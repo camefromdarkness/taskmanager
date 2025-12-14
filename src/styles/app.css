@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.app {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: background 0.3s, color 0.3s;
+}
+
+.app.light { background: #f0f0f0; color: #333; }
+.app.dark { background: #1e1e1e; color: #f0f0f0; }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.theme-switcher { font-size: 1.5rem; background: none; border: none; cursor: pointer; }
+
+.task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.task-form input[type="text"], .task-form input[type="datetime-local"] {
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.task-form button { padding: 6px 12px; border-radius: 6px; border: none; background: #4caf50; color: white; cursor: pointer; }
+
+.tags-selector {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    background: #2196f3;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.task-list { list-style: none; padding: 0; margin: 0; }
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: rgba(0,0,0,0.05);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.task-item.completed { text-decoration: line-through; opacity: 0.6; }
+.task-item.overdue { border-left: 4px solid red; }
+
+.task-item .actions button {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    margin-left: 6px;
+    cursor: pointer;
+}
+
+.search {
+    width: 100%;
+    padding: 6px 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.empty { text-align: center; color: #888; }
+
+.tags { margin-top: 5px; display: flex; gap: 6px; flex-wrap: wrap; }
